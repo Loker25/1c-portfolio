@@ -42,16 +42,16 @@
 ## Скриншоты работы системы
 
 ### Архитектура и командный интерфейс подсистемы CRM
-![Подсистема CRM](screenshots/05-crm-subsystem.png)
+(06-crm-subsystem.jpg)
 
 ### Рабочее место менеджера (Начальная страница)
-![Рабочее место менеджера](screenshots/01-manager-workplace.png)
+(01-manager-workplace.jpg)
 
 ### Заказ покупателя с автоматическим расчётом скидки
-![Заказ покупателя](screenshots/02-customer-order.png)
+(02-customer-order.jpg)
 
 ### Печатная форма «Счёт на оплату»
-![Счёт на оплату](screenshots/03-invoice-print.png)
+(03-invoice-print.jpg)
 
 ### Аналитический отчёт «Продажи по покупателям» (СКД)
-![Отчёт по продажам](screenshots/04-sales-report.png)
+(04-sales-report.jpg)
