@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="706252c8-6ab4-4da1-bd14-ad459711bb8e">
+		<Name>Действующий</Name>
+		<Code>000000003</Code>
+		<Description>Действующий</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="54f7dbe8-3542-4d8f-83cb-82fbdb4908e5">
+		<Name>НеРаботаем</Name>
+		<Code>000000002</Code>
+		<Description>Не работаем</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="529cf986-bf5e-42e8-a09a-fd847aa1d727">
+		<Name>ПотенциальныйКлиент</Name>
+		<Code>000000001</Code>
+		<Description>Потенциальный клиент</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

@@ -1,0 +1,437 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<ScalingMode>Compact</ScalingMode>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаКолонки" id="131">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа колонки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа колонки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКолонкиРасширеннаяПодсказка" id="132"/>
+			<ChildItems>
+				<UsualGroup name="Группа1" id="133">
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="134"/>
+					<ChildItems>
+						<LabelDecoration name="ДекорацияЗадачиНаСегодня" id="100">
+							<Font ref="style:TextFont" height="13" kind="StyleItem" scale="100"/>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Задачи на сегодня</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ДекорацияЗадачиНаСегодняКонтекстноеМеню" id="101"/>
+							<ExtendedTooltip name="ДекорацияЗадачиНаСегодняРасширеннаяПодсказка" id="102"/>
+						</LabelDecoration>
+						<Table name="ЗадачиНаСегодня" id="75">
+							<Height>5</Height>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<EnableStartDrag>true</EnableStartDrag>
+							<DataPath>ЗадачиНаСегодня</DataPath>
+							<RowPictureDataPath>ЗадачиНаСегодня.DefaultPicture</RowPictureDataPath>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="ЗадачиНаСегодняКонтекстноеМеню" id="76"/>
+							<AutoCommandBar name="ЗадачиНаСегодняКоманднаяПанель" id="77"/>
+							<ExtendedTooltip name="ЗадачиНаСегодняРасширеннаяПодсказка" id="78"/>
+							<SearchStringAddition name="ЗадачиНаСегодняСтрокаПоиска" id="79">
+								<AdditionSource>
+									<Item>ЗадачиНаСегодня</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗадачиНаСегодняСтрокаПоискаКонтекстноеМеню" id="80"/>
+								<ExtendedTooltip name="ЗадачиНаСегодняСтрокаПоискаРасширеннаяПодсказка" id="81"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ЗадачиНаСегодняСостояниеПросмотра" id="82">
+								<AdditionSource>
+									<Item>ЗадачиНаСегодня</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗадачиНаСегодняСостояниеПросмотраКонтекстноеМеню" id="83"/>
+								<ExtendedTooltip name="ЗадачиНаСегодняСостояниеПросмотраРасширеннаяПодсказка" id="84"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ЗадачиНаСегодняУправлениеПоиском" id="85">
+								<AdditionSource>
+									<Item>ЗадачиНаСегодня</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗадачиНаСегодняУправлениеПоискомКонтекстноеМеню" id="86"/>
+								<ExtendedTooltip name="ЗадачиНаСегодняУправлениеПоискомРасширеннаяПодсказка" id="87"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ЗадачиНаСегодняКонтрагент" id="88">
+									<DataPath>ЗадачиНаСегодня.Контрагент</DataPath>
+									<ContextMenu name="ЗадачиНаСегодняКонтрагентКонтекстноеМеню" id="89"/>
+									<ExtendedTooltip name="ЗадачиНаСегодняКонтрагентРасширеннаяПодсказка" id="90"/>
+								</LabelField>
+								<LabelField name="ЗадачиНаСегодняДатаНапоминания" id="91">
+									<DataPath>ЗадачиНаСегодня.ДатаНапоминания</DataPath>
+									<ContextMenu name="ЗадачиНаСегодняДатаНапоминанияКонтекстноеМеню" id="92"/>
+									<ExtendedTooltip name="ЗадачиНаСегодняДатаНапоминанияРасширеннаяПодсказка" id="93"/>
+								</LabelField>
+								<CheckBoxField name="ЗадачиНаСегодняВыполнено" id="94">
+									<DataPath>ЗадачиНаСегодня.Выполнено</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ЗадачиНаСегодняВыполненоКонтекстноеМеню" id="95"/>
+									<ExtendedTooltip name="ЗадачиНаСегодняВыполненоРасширеннаяПодсказка" id="96"/>
+								</CheckBoxField>
+								<LabelField name="ЗадачиНаСегодняОписаниеНапоминания" id="97">
+									<DataPath>ЗадачиНаСегодня.ОписаниеНапоминания</DataPath>
+									<ContextMenu name="ЗадачиНаСегодняОписаниеНапоминанияКонтекстноеМеню" id="98"/>
+									<ExtendedTooltip name="ЗадачиНаСегодняОписаниеНапоминанияРасширеннаяПодсказка" id="99"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+						<LabelDecoration name="ДекорацияЗадачиНаНеделю" id="72">
+							<Font ref="style:TextFont" height="13" kind="StyleItem" scale="100"/>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Задачи на неделю</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ДекорацияЗадачиНаНеделюКонтекстноеМеню" id="73"/>
+							<ExtendedTooltip name="ДекорацияЗадачиНаНеделюРасширеннаяПодсказка" id="74"/>
+						</LabelDecoration>
+						<Table name="ЗадачиНаНеделю" id="14">
+							<Height>6</Height>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<EnableStartDrag>true</EnableStartDrag>
+							<DataPath>ЗадачиНаНеделю</DataPath>
+							<RowPictureDataPath>ЗадачиНаНеделю.DefaultPicture</RowPictureDataPath>
+							<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="ЗадачиНаНеделюКонтекстноеМеню" id="15"/>
+							<AutoCommandBar name="ЗадачиНаНеделюКоманднаяПанель" id="16"/>
+							<ExtendedTooltip name="ЗадачиНаНеделюРасширеннаяПодсказка" id="17"/>
+							<SearchStringAddition name="ЗадачиНаНеделюСтрокаПоиска" id="18">
+								<AdditionSource>
+									<Item>ЗадачиНаНеделю</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗадачиНаНеделюСтрокаПоискаКонтекстноеМеню" id="19"/>
+								<ExtendedTooltip name="ЗадачиНаНеделюСтрокаПоискаРасширеннаяПодсказка" id="20"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ЗадачиНаНеделюСостояниеПросмотра" id="21">
+								<AdditionSource>
+									<Item>ЗадачиНаНеделю</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗадачиНаНеделюСостояниеПросмотраКонтекстноеМеню" id="22"/>
+								<ExtendedTooltip name="ЗадачиНаНеделюСостояниеПросмотраРасширеннаяПодсказка" id="23"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ЗадачиНаНеделюУправлениеПоиском" id="24">
+								<AdditionSource>
+									<Item>ЗадачиНаНеделю</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗадачиНаНеделюУправлениеПоискомКонтекстноеМеню" id="25"/>
+								<ExtendedTooltip name="ЗадачиНаНеделюУправлениеПоискомРасширеннаяПодсказка" id="26"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ЗадачиНаНеделюКонтрагент" id="27">
+									<DataPath>ЗадачиНаНеделю.Контрагент</DataPath>
+									<ContextMenu name="ЗадачиНаНеделюКонтрагентКонтекстноеМеню" id="28"/>
+									<ExtendedTooltip name="ЗадачиНаНеделюКонтрагентРасширеннаяПодсказка" id="29"/>
+								</LabelField>
+								<LabelField name="ЗадачиНаНеделюДатаНапоминания" id="30">
+									<DataPath>ЗадачиНаНеделю.ДатаНапоминания</DataPath>
+									<ContextMenu name="ЗадачиНаНеделюДатаНапоминанияКонтекстноеМеню" id="31"/>
+									<ExtendedTooltip name="ЗадачиНаНеделюДатаНапоминанияРасширеннаяПодсказка" id="32"/>
+								</LabelField>
+								<CheckBoxField name="ЗадачиНаНеделюВыполнено" id="33">
+									<DataPath>ЗадачиНаНеделю.Выполнено</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ЗадачиНаНеделюВыполненоКонтекстноеМеню" id="34"/>
+									<ExtendedTooltip name="ЗадачиНаНеделюВыполненоРасширеннаяПодсказка" id="35"/>
+								</CheckBoxField>
+								<LabelField name="ЗадачиНаНеделюОписаниеНапоминания" id="36">
+									<DataPath>ЗадачиНаНеделю.ОписаниеНапоминания</DataPath>
+									<ContextMenu name="ЗадачиНаНеделюОписаниеНапоминанияКонтекстноеМеню" id="37"/>
+									<ExtendedTooltip name="ЗадачиНаНеделюОписаниеНапоминанияРасширеннаяПодсказка" id="38"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа2" id="135">
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="136"/>
+					<ChildItems>
+						<LabelDecoration name="ДекорацияВсеНевыполненныеЗадачи" id="128">
+							<Font ref="style:TextFont" height="13" kind="StyleItem" scale="100"/>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Все невыполненные задачи</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ДекорацияВсеНевыполненныеЗадачиКонтекстноеМеню" id="129"/>
+							<ExtendedTooltip name="ДекорацияВсеНевыполненныеЗадачиРасширеннаяПодсказка" id="130"/>
+						</LabelDecoration>
+						<Table name="ВсеНевыполненныеЗадачи" id="103">
+							<Height>11</Height>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<EnableStartDrag>true</EnableStartDrag>
+							<DataPath>ВсеНевыполненныеЗадачи</DataPath>
+							<RowPictureDataPath>ВсеНевыполненныеЗадачи.DefaultPicture</RowPictureDataPath>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="ВсеНевыполненныеЗадачиКонтекстноеМеню" id="104"/>
+							<AutoCommandBar name="ВсеНевыполненныеЗадачиКоманднаяПанель" id="105"/>
+							<ExtendedTooltip name="ВсеНевыполненныеЗадачиРасширеннаяПодсказка" id="106"/>
+							<SearchStringAddition name="ВсеНевыполненныеЗадачиСтрокаПоиска" id="107">
+								<AdditionSource>
+									<Item>ВсеНевыполненныеЗадачи</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВсеНевыполненныеЗадачиСтрокаПоискаКонтекстноеМеню" id="108"/>
+								<ExtendedTooltip name="ВсеНевыполненныеЗадачиСтрокаПоискаРасширеннаяПодсказка" id="109"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ВсеНевыполненныеЗадачиСостояниеПросмотра" id="110">
+								<AdditionSource>
+									<Item>ВсеНевыполненныеЗадачи</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВсеНевыполненныеЗадачиСостояниеПросмотраКонтекстноеМеню" id="111"/>
+								<ExtendedTooltip name="ВсеНевыполненныеЗадачиСостояниеПросмотраРасширеннаяПодсказка" id="112"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ВсеНевыполненныеЗадачиУправлениеПоиском" id="113">
+								<AdditionSource>
+									<Item>ВсеНевыполненныеЗадачи</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ВсеНевыполненныеЗадачиУправлениеПоискомКонтекстноеМеню" id="114"/>
+								<ExtendedTooltip name="ВсеНевыполненныеЗадачиУправлениеПоискомРасширеннаяПодсказка" id="115"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ВсеНевыполненныеЗадачиКонтрагент" id="116">
+									<DataPath>ВсеНевыполненныеЗадачи.Контрагент</DataPath>
+									<ContextMenu name="ВсеНевыполненныеЗадачиКонтрагентКонтекстноеМеню" id="117"/>
+									<ExtendedTooltip name="ВсеНевыполненныеЗадачиКонтрагентРасширеннаяПодсказка" id="118"/>
+								</LabelField>
+								<LabelField name="ВсеНевыполненныеЗадачиДатаНапоминания" id="119">
+									<DataPath>ВсеНевыполненныеЗадачи.ДатаНапоминания</DataPath>
+									<ContextMenu name="ВсеНевыполненныеЗадачиДатаНапоминанияКонтекстноеМеню" id="120"/>
+									<ExtendedTooltip name="ВсеНевыполненныеЗадачиДатаНапоминанияРасширеннаяПодсказка" id="121"/>
+								</LabelField>
+								<CheckBoxField name="ВсеНевыполненныеЗадачиВыполнено" id="122">
+									<DataPath>ВсеНевыполненныеЗадачи.Выполнено</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ВсеНевыполненныеЗадачиВыполненоКонтекстноеМеню" id="123"/>
+									<ExtendedTooltip name="ВсеНевыполненныеЗадачиВыполненоРасширеннаяПодсказка" id="124"/>
+								</CheckBoxField>
+								<LabelField name="ВсеНевыполненныеЗадачиОписаниеНапоминания" id="125">
+									<DataPath>ВсеНевыполненныеЗадачи.ОписаниеНапоминания</DataPath>
+									<ContextMenu name="ВсеНевыполненныеЗадачиОписаниеНапоминанияКонтекстноеМеню" id="126"/>
+									<ExtendedTooltip name="ВсеНевыполненныеЗадачиОписаниеНапоминанияРасширеннаяПодсказка" id="127"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.РабочееМестоМенеджера</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ЗадачиНаСегодня" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Задачи на сегодня</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>InformationRegister.Напоминания</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Выполнено</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">ДатаНапоминания</dcsset:left>
+							<dcsset:comparisonType>GreaterOrEqual</dcsset:comparisonType>
+							<dcsset:right xsi:type="v8:StandardBeginningDate">
+								<v8:variant xsi:type="v8:StandardBeginningDateVariant">BeginningOfThisDay</v8:variant>
+							</dcsset:right>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">ДатаНапоминания</dcsset:left>
+							<dcsset:comparisonType>Less</dcsset:comparisonType>
+							<dcsset:right xsi:type="v8:StandardBeginningDate">
+								<v8:variant xsi:type="v8:StandardBeginningDateVariant">BeginningOfNextDay</v8:variant>
+							</dcsset:right>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ЗадачиНаНеделю" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Задачи на неделю</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>InformationRegister.Напоминания</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Выполнено</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">ДатаНапоминания</dcsset:left>
+							<dcsset:comparisonType>GreaterOrEqual</dcsset:comparisonType>
+							<dcsset:right xsi:type="v8:StandardBeginningDate">
+								<v8:variant xsi:type="v8:StandardBeginningDateVariant">BeginningOfThisWeek</v8:variant>
+							</dcsset:right>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">ДатаНапоминания</dcsset:left>
+							<dcsset:comparisonType>Less</dcsset:comparisonType>
+							<dcsset:right xsi:type="v8:StandardBeginningDate">
+								<v8:variant xsi:type="v8:StandardBeginningDateVariant">BeginningOfNextWeek</v8:variant>
+							</dcsset:right>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ВсеНевыполненныеЗадачи" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Все невыполненные задачи</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>InformationRegister.Напоминания</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Выполнено</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+	</Attributes>
+</Form>
