@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CalculationTypePredefinedItems" version="2.20">
+	<Item id="f253b9af-0b8e-40bf-b419-af6374d1b75b">
+		<Name>Больничный</Name>
+		<Code>003</Code>
+		<Description>Больничный</Description>
+		<ActionPeriodIsBase>false</ActionPeriodIsBase>
+	</Item>
+	<Item id="b1706719-f04d-4bf1-b0ac-70892b8b2962">
+		<Name>Оклад</Name>
+		<Code>001</Code>
+		<Description>Оклад</Description>
+		<ActionPeriodIsBase>false</ActionPeriodIsBase>
+		<Leading>
+			<CalculationType>ChartOfCalculationTypes.ОсновныеНачисления.Отпуск</CalculationType>
+		</Leading>
+		<Displaced>
+			<CalculationType>ChartOfCalculationTypes.ОсновныеНачисления.Больничный</CalculationType>
+			<CalculationType>ChartOfCalculationTypes.ОсновныеНачисления.Отпуск</CalculationType>
+		</Displaced>
+	</Item>
+	<Item id="fe983f21-3d48-4b93-8afb-91da6cbd9535">
+		<Name>Отпуск</Name>
+		<Code>002</Code>
+		<Description>Отпуск</Description>
+		<ActionPeriodIsBase>false</ActionPeriodIsBase>
+		<Displaced>
+			<CalculationType>ChartOfCalculationTypes.ОсновныеНачисления.Больничный</CalculationType>
+		</Displaced>
+	</Item>
+</PredefinedData>
