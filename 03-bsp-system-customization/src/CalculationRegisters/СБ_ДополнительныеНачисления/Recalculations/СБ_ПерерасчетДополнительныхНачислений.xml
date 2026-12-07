@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Recalculation uuid="11cf35c3-2707-4a27-a4fb-6a29e52e2a01">
+		<InternalInfo>
+			<xr:GeneratedType name="RecalculationRecord.СБ_ДополнительныеНачисления.СБ_ПерерасчетДополнительныхНачислений" category="Record">
+				<xr:TypeId>b87f8b91-8ecd-42c4-b9cb-cc7f8fed3a18</xr:TypeId>
+				<xr:ValueId>c1043952-ec32-4641-9996-ad64980c6836</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="RecalculationManager.СБ_ДополнительныеНачисления.СБ_ПерерасчетДополнительныхНачислений" category="Manager">
+				<xr:TypeId>ef9e02e1-07ef-45e1-b20d-4ab6a1a10c15</xr:TypeId>
+				<xr:ValueId>28cb0fbb-d234-4520-93a7-18037b3fc968</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="RecalculationRecordSet.СБ_ДополнительныеНачисления.СБ_ПерерасчетДополнительныхНачислений" category="RecordSet">
+				<xr:TypeId>8c80bc8c-c6a7-4ce0-b16e-b48585276ad7</xr:TypeId>
+				<xr:ValueId>5cf68354-3aa7-4ccd-9a30-7520c5757ee4</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>СБ_ПерерасчетДополнительныхНачислений</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перерасчет дополнительных начислений</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<DataLockControlMode>Managed</DataLockControlMode>
+		</Properties>
+		<ChildObjects>
+			<Dimension uuid="c97b04f3-dd9e-42c1-960a-14c8fbec7e13">
+				<Properties>
+					<Name>Организация</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Организация</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<RegisterDimension>CalculationRegister.СБ_ДополнительныеНачисления.Dimension.Организация</RegisterDimension>
+					<LeadingRegisterData>
+						<xr:Item xsi:type="xr:MDObjectRef">CalculationRegister.СБ_ДополнительныеНачисления.Dimension.Организация</xr:Item>
+					</LeadingRegisterData>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="8befecba-e704-4b66-acb6-28b4f7662f9a">
+				<Properties>
+					<Name>ФизическоеЛицо</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Физическое лицо</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<RegisterDimension>CalculationRegister.СБ_ДополнительныеНачисления.Dimension.ФизическоеЛицо</RegisterDimension>
+					<LeadingRegisterData>
+						<xr:Item xsi:type="xr:MDObjectRef">CalculationRegister.СБ_ДополнительныеНачисления.Dimension.ФизическоеЛицо</xr:Item>
+					</LeadingRegisterData>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</Recalculation>
+</MetaDataObject>

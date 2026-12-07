@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаСоздатьДоговор" id="19">
+				<Type>CommandBarButton</Type>
+				<CommandName>0</CommandName>
+				<ExtendedTooltip name="ФормаСоздатьДоговорРасширеннаяПодсказка" id="20"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer" callType="After">ПриСозданииНаСервереПосле</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="Родитель" id="7">
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="РодительКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="РодительРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="ПолноеЮридическоеНаименование" id="10">
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПолноеЮридическоеНаименованиеКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ПолноеЮридическоеНаименованиеРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="ИНН" id="13">
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ИННКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ИННРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="ДатаРегистрации" id="16">
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ДатаРегистрацииКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ДатаРегистрацииРасширеннаяПодсказка" id="18"/>
+		</InputField>
+	</ChildItems>
+	<Attributes/>
+	<Commands>
+		<Command name="СБП_ОбновитьМаркер" id="1000000">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить маркер</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>СБП обновить маркер</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action callType="After">СБП_ОбновитьМаркерПосле</Action>
+		</Command>
+	</Commands>
+	<BaseForm version="2.20">
+		<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+		<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+			<ChildItems>
+				<Button name="ФормаСоздатьДоговор" id="19">
+					<Type>CommandBarButton</Type>
+					<CommandName>0</CommandName>
+					<ExtendedTooltip name="ФормаСоздатьДоговорРасширеннаяПодсказка" id="20"/>
+				</Button>
+			</ChildItems>
+		</AutoCommandBar>
+		<ChildItems>
+			<InputField name="Код" id="1">
+				<EditMode>EnterOnInput</EditMode>
+				<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+				<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+			</InputField>
+			<InputField name="Наименование" id="4">
+				<EditMode>EnterOnInput</EditMode>
+				<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+				<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+			</InputField>
+			<InputField name="Родитель" id="7">
+				<EditMode>EnterOnInput</EditMode>
+				<ContextMenu name="РодительКонтекстноеМеню" id="8"/>
+				<ExtendedTooltip name="РодительРасширеннаяПодсказка" id="9"/>
+			</InputField>
+			<InputField name="ПолноеЮридическоеНаименование" id="10">
+				<EditMode>EnterOnInput</EditMode>
+				<ContextMenu name="ПолноеЮридическоеНаименованиеКонтекстноеМеню" id="11"/>
+				<ExtendedTooltip name="ПолноеЮридическоеНаименованиеРасширеннаяПодсказка" id="12"/>
+			</InputField>
+			<InputField name="ИНН" id="13">
+				<EditMode>EnterOnInput</EditMode>
+				<ContextMenu name="ИННКонтекстноеМеню" id="14"/>
+				<ExtendedTooltip name="ИННРасширеннаяПодсказка" id="15"/>
+			</InputField>
+			<InputField name="ДатаРегистрации" id="16">
+				<EditMode>EnterOnInput</EditMode>
+				<ContextMenu name="ДатаРегистрацииКонтекстноеМеню" id="17"/>
+				<ExtendedTooltip name="ДатаРегистрацииРасширеннаяПодсказка" id="18"/>
+			</InputField>
+		</ChildItems>
+		<Attributes/>
+	</BaseForm>
+</Form>

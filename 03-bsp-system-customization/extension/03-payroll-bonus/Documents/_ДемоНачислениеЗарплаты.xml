@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="1b324f6c-ee55-4a5a-9d82-2fbe5b9a4aeb">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject._ДемоНачислениеЗарплаты" category="Object">
+				<xr:TypeId>ba288b66-bb7d-437c-95ce-e1418fb31c9f</xr:TypeId>
+				<xr:ValueId>eca34d79-5a80-4396-82fc-5d4195db90d2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef._ДемоНачислениеЗарплаты" category="Ref">
+				<xr:TypeId>542253b2-cdb3-4657-8272-8950c89bb2de</xr:TypeId>
+				<xr:ValueId>a6c099ef-c44d-49fe-b6f5-b165eac864a5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection._ДемоНачислениеЗарплаты" category="Selection">
+				<xr:TypeId>314157e1-ba20-4ee1-b9f0-9193370c502d</xr:TypeId>
+				<xr:ValueId>87dd8832-163b-411d-b1d6-d82103578d40</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList._ДемоНачислениеЗарплаты" category="List">
+				<xr:TypeId>c3a95d26-3ed7-46c3-91e0-bca109bf6935</xr:TypeId>
+				<xr:ValueId>6c3a71fc-8dac-4844-85f0-45ff4e274497</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager._ДемоНачислениеЗарплаты" category="Manager">
+				<xr:TypeId>d6f1e6c1-31d6-4337-9d04-0c2954a7df99</xr:TypeId>
+				<xr:ValueId>fb9e3575-7a45-442e-8669-c4559fcee653</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>_ДемоНачислениеЗарплаты</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>6bc726e3-2f94-498d-9584-c1a54fda5b27</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаДокумента</Form>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

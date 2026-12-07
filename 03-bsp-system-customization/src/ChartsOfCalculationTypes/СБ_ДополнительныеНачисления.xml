@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<ChartOfCalculationTypes uuid="b534cece-9975-47d9-9491-fb813418a876">
+		<InternalInfo>
+			<xr:GeneratedType name="ChartOfCalculationTypesObject.СБ_ДополнительныеНачисления" category="Object">
+				<xr:TypeId>71b9dd7f-7100-49b7-a7dd-77eaa26c26da</xr:TypeId>
+				<xr:ValueId>8e6de6af-f109-4479-9348-ca037a471ded</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ChartOfCalculationTypesRef.СБ_ДополнительныеНачисления" category="Ref">
+				<xr:TypeId>1e415aba-10c5-4cbd-9653-e2365cb89314</xr:TypeId>
+				<xr:ValueId>3ab837fd-87a0-44eb-8b45-102272a3e880</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ChartOfCalculationTypesSelection.СБ_ДополнительныеНачисления" category="Selection">
+				<xr:TypeId>18f18b33-8a96-47d0-8fbd-73660225627d</xr:TypeId>
+				<xr:ValueId>2dacbe6c-74e2-43bc-b46a-7021dda87040</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ChartOfCalculationTypesList.СБ_ДополнительныеНачисления" category="List">
+				<xr:TypeId>36294f09-d45c-435f-ba5e-0b1cd35598f5</xr:TypeId>
+				<xr:ValueId>73bfb401-7422-4398-9993-f2f5d5a7706c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ChartOfCalculationTypesManager.СБ_ДополнительныеНачисления" category="Manager">
+				<xr:TypeId>e59784ad-6ddc-4945-ba21-c80becd694c6</xr:TypeId>
+				<xr:ValueId>924f54c8-95c1-49ad-a1ae-0ea6f181f896</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DisplacingCalculationTypes.СБ_ДополнительныеНачисления" category="DisplacingCalculationTypes">
+				<xr:TypeId>621be94e-0624-456c-9c20-e2bcc4865218</xr:TypeId>
+				<xr:ValueId>fe5c8f95-a588-4c1b-9c76-b3109e3eb2b4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DisplacingCalculationTypesRow.СБ_ДополнительныеНачисления" category="DisplacingCalculationTypesRow">
+				<xr:TypeId>7f712ec2-4f6f-4bee-86e4-6970e976a299</xr:TypeId>
+				<xr:ValueId>c7d03fef-57c0-411a-847a-babf4f652e7c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="BaseCalculationTypes.СБ_ДополнительныеНачисления" category="BaseCalculationTypes">
+				<xr:TypeId>4d9a0013-eeec-425b-8735-6c1618d30e42</xr:TypeId>
+				<xr:ValueId>bbfcd02b-e753-4a66-b4fa-33026b0306b9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="BaseCalculationTypesRow.СБ_ДополнительныеНачисления" category="BaseCalculationTypesRow">
+				<xr:TypeId>f4beb3d1-c3f5-4cee-a244-eba2dbbb8535</xr:TypeId>
+				<xr:ValueId>6e98331a-2024-491d-8264-c2ec5f710e6b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="LeadingCalculationTypes.СБ_ДополнительныеНачисления" category="LeadingCalculationTypes">
+				<xr:TypeId>74e6b5cd-352e-4000-881f-57b01a5da6ed</xr:TypeId>
+				<xr:ValueId>51b21a95-9153-4573-a807-c2e4f3a639d2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="LeadingCalculationTypesRow.СБ_ДополнительныеНачисления" category="LeadingCalculationTypesRow">
+				<xr:TypeId>b162a260-a443-4a4a-a45a-1e1c477279f0</xr:TypeId>
+				<xr:ValueId>3a5c556e-180f-4545-84c9-c8899fdc6b18</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>СБ_ДополнительныеНачисления</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дополнительные начисления</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<UseStandardCommands>true</UseStandardCommands>
+			<CodeLength>9</CodeLength>
+			<DescriptionLength>40</DescriptionLength>
+			<CodeType>String</CodeType>
+			<CodeAllowedLength>Variable</CodeAllowedLength>
+			<DefaultPresentation>AsDescription</DefaultPresentation>
+			<EditType>InDialog</EditType>
+			<QuickChoice>false</QuickChoice>
+			<ChoiceMode>BothWays</ChoiceMode>
+			<InputByString>
+				<xr:Field>ChartOfCalculationTypes.СБ_ДополнительныеНачисления.StandardAttribute.Description</xr:Field>
+				<xr:Field>ChartOfCalculationTypes.СБ_ДополнительныеНачисления.StandardAttribute.Code</xr:Field>
+			</InputByString>
+			<SearchStringModeOnInputByString>Begin</SearchStringModeOnInputByString>
+			<FullTextSearchOnInputByString>DontUse</FullTextSearchOnInputByString>
+			<ChoiceDataGetModeOnInputByString>Directly</ChoiceDataGetModeOnInputByString>
+			<CreateOnInput>DontUse</CreateOnInput>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+			<DefaultObjectForm/>
+			<DefaultListForm/>
+			<DefaultChoiceForm/>
+			<AuxiliaryObjectForm/>
+			<AuxiliaryListForm/>
+			<AuxiliaryChoiceForm/>
+			<BasedOn/>
+			<DependenceOnCalculationTypes>OnActionPeriod</DependenceOnCalculationTypes>
+			<BaseCalculationTypes>
+				<xr:Item xsi:type="xr:MDObjectRef">ChartOfCalculationTypes._ДемоОсновныеНачисления</xr:Item>
+			</BaseCalculationTypes>
+			<ActionPeriodUse>true</ActionPeriodUse>
+			<Characteristics/>
+			<PredefinedDataUpdate>Auto</PredefinedDataUpdate>
+			<IncludeHelpInContents>false</IncludeHelpInContents>
+			<DataLockFields/>
+			<DataLockControlMode>Managed</DataLockControlMode>
+			<FullTextSearch>Use</FullTextSearch>
+			<ObjectPresentation/>
+			<ExtendedObjectPresentation/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+			<DataHistory>DontUse</DataHistory>
+			<UpdateDataHistoryImmediatelyAfterWrite>false</UpdateDataHistoryImmediatelyAfterWrite>
+			<ExecuteAfterWriteDataHistoryVersionProcessing>false</ExecuteAfterWriteDataHistoryVersionProcessing>
+		</Properties>
+		<ChildObjects/>
+	</ChartOfCalculationTypes>
+</MetaDataObject>
